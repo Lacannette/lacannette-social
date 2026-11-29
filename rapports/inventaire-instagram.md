@@ -2,6 +2,7 @@
 
 | Date | Type | Lien | Début du texte |
 |---|---|---|---|
+| 2026-11-28 | IMAGE | [ouvrir](https://www.instagram.com/p/DgSInBHDT26/) | Encore 3 jours. −150 € sur les packs Découverte, Pro et Ultr |
 | 2026-11-27 | IMAGE | [ouvrir](https://www.instagram.com/p/DgQSFoukdke/) | Même boisson, deux contenants. 🥤  À gauche, la canette scell |
 | 2026-11-26 | VIDEO | [ouvrir](https://www.instagram.com/reel/DgNr6a7hLeA/) | Vos clients font votre pub. Une boisson dans une canette à v |
 | 2026-11-25 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DgKbRNIl5WE/) | Noël, version glacée. Le froid se vend aussi en décembre. Tr |
@@ -26,4 +27,3 @@
 | 2026-11-09 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DfhLMfFAihW/) | 3 couvercles, 3 usages. 🥤 Classique pour les sodas et thés g |
 | 2026-11-08 | IMAGE | [ouvrir](https://www.instagram.com/p/Dfefd7BHBn_/) | 250 ml, 330 ml ou 500 ml : choisissez le format qui colle à  |
 | 2026-11-07 | IMAGE | [ouvrir](https://www.instagram.com/p/DfcBk3TjG8S/) | Ce que vos clients vont dire quand ils verront votre canette |
-| 2026-11-06 | IMAGE | [ouvrir](https://www.instagram.com/p/DfaF9DDkXkX/) | Encore 10 jours pour en profiter ! 🎃 Votre logo imprimé grat |

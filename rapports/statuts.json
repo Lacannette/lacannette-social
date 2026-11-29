@@ -444,5 +444,40 @@
         "le": "2026-11-29 09:38"
       }
     }
+  },
+  "2026-11-29-saison-2027": {
+    "statut": "programmé",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgUosFSDYk6/",
+        "le": "2026-11-29 11:40"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122139047367340795",
+        "le": "2026-11-29 11:40"
+      },
+      "tiktok": {
+        "statut": "nouvel essai",
+        "erreur": "Zernio injoignable : ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+        "tentatives": 1
+      }
+    }
+  },
+  "2026-11-29-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4041034088512816501 | https://www.instagram.com/stories/lacanettte/4041034253844551081 | https://www.instagram.com/stories/lacanettte/4041034336924940581",
+        "le": "2026-11-29 11:41"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-29 11:41"
+      }
+    }
   }
 }

@@ -446,7 +446,7 @@
     }
   },
   "2026-11-29-saison-2027": {
-    "statut": "programmé",
+    "statut": "échec",
     "resultats": {
       "instagram": {
         "statut": "publié",
@@ -459,9 +459,9 @@
         "le": "2026-11-29 11:40"
       },
       "tiktok": {
-        "statut": "nouvel essai",
+        "statut": "échec",
         "erreur": "Zernio refuse : This exact content is already scheduled, publishing, or posted on this account within 24 hours of this post. Space identical posts at least 24 hours apart, or change the text or media. (HTTP 409)",
-        "tentatives": 2
+        "tentatives": 3
       }
     }
   },

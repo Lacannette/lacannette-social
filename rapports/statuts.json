@@ -460,8 +460,8 @@
       },
       "tiktok": {
         "statut": "nouvel essai",
-        "erreur": "Zernio injoignable : ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-        "tentatives": 1
+        "erreur": "Zernio refuse : This exact content is already scheduled, publishing, or posted on this account within 24 hours of this post. Space identical posts at least 24 hours apart, or change the text or media. (HTTP 409)",
+        "tentatives": 2
       }
     }
   },

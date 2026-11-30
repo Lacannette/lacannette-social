@@ -509,5 +509,25 @@
         "le": "2026-11-30 10:14"
       }
     }
+  },
+  "2026-11-30-dernier-jour": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgXVCylDu7s/",
+        "le": "2026-11-30 12:45"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122139226821340795",
+        "le": "2026-11-30 12:45"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-30 12:46"
+      }
+    }
   }
 }

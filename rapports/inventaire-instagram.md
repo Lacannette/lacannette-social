@@ -2,6 +2,7 @@
 
 | Date | Type | Lien | Début du texte |
 |---|---|---|---|
+| 2026-11-30 | IMAGE | [ouvrir](https://www.instagram.com/p/DgXVCylDu7s/) | Dernier jour. Le Black Friday se termine ce soir à minuit :  |
 | 2026-11-29 | IMAGE | [ouvrir](https://www.instagram.com/p/DgUosFSDYk6/) | Votre saison 2027 commence maintenant. Commandez cet hiver : |
 | 2026-11-28 | IMAGE | [ouvrir](https://www.instagram.com/p/DgSInBHDT26/) | Encore 3 jours. −150 € sur les packs Découverte, Pro et Ultr |
 | 2026-11-27 | IMAGE | [ouvrir](https://www.instagram.com/p/DgQSFoukdke/) | Même boisson, deux contenants. 🥤  À gauche, la canette scell |
@@ -26,4 +27,3 @@
 | 2026-11-12 | IMAGE | [ouvrir](https://www.instagram.com/p/DfpmJJzFA9v/) | Livré au transat. ☀️ Hôtels, plages, rooftops : vos boissons |
 | 2026-11-10 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DfkcjvhJRun/) | Food truck ? Servez en canette. 🚚 Zéro fuite, 3 secondes de  |
 | 2026-11-09 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DfhLMfFAihW/) | 3 couvercles, 3 usages. 🥤 Classique pour les sodas et thés g |
-| 2026-11-08 | IMAGE | [ouvrir](https://www.instagram.com/p/Dfefd7BHBn_/) | 250 ml, 330 ml ou 500 ml : choisissez le format qui colle à  |

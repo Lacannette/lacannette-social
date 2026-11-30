@@ -132,7 +132,7 @@ def publish_facebook(item, urls):
 def publish_tiktok(item, urls):
     import zernio
     if zernio.enabled():
-        return zernio.publish_tiktok(item, urls)
+        return _zernio_ok_si_doublon(zernio.publish_tiktok, item, urls)
     import tiktok
     return tiktok.publish(item, urls)
 
@@ -141,7 +141,19 @@ def publish_youtube(item, urls):
     import zernio
     if not zernio.enabled():
         raise MetaError("Secret ZERNIO_API_KEY absent : YouTube indisponible")
-    return zernio.publish_youtube(item, urls)
+    return _zernio_ok_si_doublon(zernio.publish_youtube, item, urls)
+
+
+def _zernio_ok_si_doublon(fn, item, urls):
+    """Zernio refuse un contenu identique déjà envoyé (HTTP 409) : c'est que la
+    première tentative est passée. On le compte comme publié, sans alerte."""
+    import zernio
+    try:
+        return fn(item, urls)
+    except zernio.ZernioError as e:
+        if "HTTP 409" in str(e) and "already" in str(e):
+            return "publié via Zernio (déjà envoyé)"
+        raise
 
 
 PUBLISHERS = {"instagram": publish_instagram, "facebook": publish_facebook,

@@ -564,5 +564,57 @@
         "le": "2026-12-02 14:08"
       }
     }
+  },
+  "2026-12-03-avis-mana": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgfgA0ciVtN/",
+        "le": "2026-12-03 16:55"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122139759051340795",
+        "le": "2026-12-03 16:55"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-03 16:56"
+      }
+    }
+  },
+  "2026-12-03-stories-avis": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4044092198225300505 | https://www.instagram.com/stories/lacanettte/4044092286136672001",
+        "le": "2026-12-03 16:56"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-03 16:56"
+      }
+    }
+  },
+  "2026-12-02-faq-1": {
+    "statut": "échec",
+    "resultats": {
+      "instagram": {
+        "statut": "échec",
+        "erreur": "Heure dépassée de 22 h : non publiée pour éviter un contenu périmé"
+      },
+      "facebook": {
+        "statut": "échec",
+        "erreur": "Heure dépassée de 22 h : non publiée pour éviter un contenu périmé"
+      },
+      "tiktok": {
+        "statut": "échec",
+        "erreur": "Heure dépassée de 22 h : non publiée pour éviter un contenu périmé"
+      }
+    }
   }
 }

@@ -616,5 +616,41 @@
         "erreur": "Heure dépassée de 22 h : non publiée pour éviter un contenu périmé"
       }
     }
+  },
+  "2026-12-03-reel-formats": {
+    "statut": "échec",
+    "resultats": {
+      "instagram": {
+        "statut": "échec",
+        "erreur": "Heure dépassée de 15 h : non publiée pour éviter un contenu périmé"
+      },
+      "facebook": {
+        "statut": "échec",
+        "erreur": "Heure dépassée de 15 h : non publiée pour éviter un contenu périmé"
+      },
+      "tiktok": {
+        "statut": "échec",
+        "erreur": "Heure dépassée de 15 h : non publiée pour éviter un contenu périmé"
+      },
+      "youtube": {
+        "statut": "échec",
+        "erreur": "Heure dépassée de 15 h : non publiée pour éviter un contenu périmé"
+      }
+    }
+  },
+  "2026-12-04-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4044604835689636229 | https://www.instagram.com/stories/lacanettte/4044604906396272081 | https://www.instagram.com/stories/lacanettte/4044605059027014985",
+        "le": "2026-12-04 09:55"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-04 09:55"
+      }
+    }
   }
 }

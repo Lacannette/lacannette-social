@@ -2,6 +2,7 @@
 
 | Date | Type | Lien | Début du texte |
 |---|---|---|---|
+| 2026-12-03 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DgfgA0ciVtN/) | « Tout a été très professionnel du début à la fin, avec un e |
 | 2026-12-01 | IMAGE | [ouvrir](https://www.instagram.com/p/DgaCBRIEr-e/) | Offert : le kit autocollants machine. Avant, une machine bla |
 | 2026-11-30 | IMAGE | [ouvrir](https://www.instagram.com/p/DgXVCylDu7s/) | Dernier jour. Le Black Friday se termine ce soir à minuit :  |
 | 2026-11-29 | IMAGE | [ouvrir](https://www.instagram.com/p/DgUosFSDYk6/) | Votre saison 2027 commence maintenant. Commandez cet hiver : |
@@ -26,4 +27,3 @@
 | 2026-11-14 | IMAGE | [ouvrir](https://www.instagram.com/p/DfuDHD4Cr5h/) | Cafés, restos, hôtels, food trucks : une seule machine, quat |
 | 2026-11-13 | IMAGE | [ouvrir](https://www.instagram.com/p/DfsHgg2Cbss/) | Plus que 3 jours ! ⏳ Logo offert sur le Pack Découverte : 1  |
 | 2026-11-12 | IMAGE | [ouvrir](https://www.instagram.com/p/DfpmJJzFA9v/) | Livré au transat. ☀️ Hôtels, plages, rooftops : vos boissons |
-| 2026-11-10 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DfkcjvhJRun/) | Food truck ? Servez en canette. 🚚 Zéro fuite, 3 secondes de  |

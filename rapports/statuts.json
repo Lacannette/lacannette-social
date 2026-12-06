@@ -687,5 +687,40 @@
         "le": "2026-12-05 18:55"
       }
     }
+  },
+  "2026-12-06-the-body-club": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgnSIYsj3iF/",
+        "le": "2026-12-06 17:28"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122140204323340795",
+        "le": "2026-12-06 17:28"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-06 17:28"
+      }
+    }
+  },
+  "2026-12-06-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4046282907932626096 | https://www.instagram.com/stories/lacanettte/4046283078817002323 | https://www.instagram.com/stories/lacanettte/4046283245641229135",
+        "le": "2026-12-06 17:29"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-06 17:30"
+      }
+    }
   }
 }

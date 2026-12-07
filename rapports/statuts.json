@@ -722,5 +722,20 @@
         "le": "2026-12-06 17:30"
       }
     }
+  },
+  "2026-12-07-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4046978435323160919 | https://www.instagram.com/stories/lacanettte/4046978591728768706 | https://www.instagram.com/stories/lacanettte/4046978742027477069",
+        "le": "2026-12-07 16:31"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-07 16:31"
+      }
+    }
   }
 }

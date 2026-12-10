@@ -2,6 +2,8 @@
 
 | Date | Type | Lien | Début du texte |
 |---|---|---|---|
+| 2026-12-10 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DgyGK2KDjC6/) | « Le rendu est impeccable, le logo est parfaitement réalisé  |
+| 2026-12-10 | VIDEO | [ouvrir](https://www.instagram.com/reel/DgwYxtaPPmO/) | Un gobelet, personne ne le filme. Une canette, si. Transpare |
 | 2026-12-08 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DgsYfXmjI3V/) | Comment ça marche ? Remplir, poser le couvercle, sceller, se |
 | 2026-12-06 | IMAGE | [ouvrir](https://www.instagram.com/p/DgnSIYsj3iF/) | Ils ont scellé leur marque. The Body Club sert ses boissons  |
 | 2026-12-03 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DgfgA0ciVtN/) | « Tout a été très professionnel du début à la fin, avec un e |
@@ -25,5 +27,3 @@
 | 2026-11-18 | IMAGE | [ouvrir](https://www.instagram.com/p/Df4WSM6hyO2/) | L’ube du jour. 💜 La couleur qui arrête le scroll. #canettepe |
 | 2026-11-17 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/Df2eHwzMfhX/) | Commander chez LaCannette, c’est 4 étapes : vous écrivez, vo |
 | 2026-11-16 | IMAGE | [ouvrir](https://www.instagram.com/p/Dfz16ZzCaaU/) | Plus jamais à court de canettes. 📦 Réassort à votre logo : v |
-| 2026-11-15 | IMAGE | [ouvrir](https://www.instagram.com/p/DfwhB1dGT7B/) | Dernier jour ! 🎃 Ce soir minuit, fin du logo offert sur le P |
-| 2026-11-14 | IMAGE | [ouvrir](https://www.instagram.com/p/DfuDHD4Cr5h/) | Cafés, restos, hôtels, food trucks : une seule machine, quat |

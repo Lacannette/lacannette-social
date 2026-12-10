@@ -772,5 +772,20 @@
         "le": "2026-12-09 15:37"
       }
     }
+  },
+  "2026-12-09-reel-gobelet": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/DgwYxtaPPmO/",
+        "le": "2026-12-10 06:20"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/1177843698441193",
+        "le": "2026-12-10 06:20"
+      }
+    }
   }
 }

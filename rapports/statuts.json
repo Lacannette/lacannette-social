@@ -787,5 +787,38 @@
         "le": "2026-12-10 06:20"
       }
     }
+  },
+  "2026-12-10-avis-body-club": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgyGK2KDjC6/",
+        "le": "2026-12-10 22:15"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122140823973340795",
+        "le": "2026-12-10 22:15"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-10 22:15"
+      }
+    }
+  },
+  "2026-12-10-stories-avis": {
+    "statut": "échec",
+    "resultats": {
+      "instagram": {
+        "statut": "échec",
+        "erreur": "Heure dépassée de 13 h : non publiée pour éviter un contenu périmé"
+      },
+      "facebook": {
+        "statut": "échec",
+        "erreur": "Heure dépassée de 13 h : non publiée pour éviter un contenu périmé"
+      }
+    }
   }
 }

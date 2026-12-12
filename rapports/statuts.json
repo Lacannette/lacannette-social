@@ -852,5 +852,20 @@
         "erreur": "Heure dépassée de 17 h : non publiée pour éviter un contenu périmé"
       }
     }
+  },
+  "2026-12-12-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4050730034268164476 | https://www.instagram.com/stories/lacanettte/4050730200522021305 | https://www.instagram.com/stories/lacanettte/4050730362782866905",
+        "le": "2026-12-12 20:45"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-12 20:45"
+      }
+    }
   }
 }

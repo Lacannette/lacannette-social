@@ -809,5 +809,20 @@
     "statut": "annulé",
     "resultats": {},
     "erreur": "Stories ratées (robot en retard), non republiées"
+  },
+  "2026-12-14-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4051997215472431666 | https://www.instagram.com/stories/lacanettte/4051997301858276901 | https://www.instagram.com/stories/lacanettte/4051997372774638930",
+        "le": "2026-12-14 14:42"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-14 14:42"
+      }
+    }
   }
 }

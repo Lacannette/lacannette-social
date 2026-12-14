@@ -600,44 +600,6 @@
       }
     }
   },
-  "2026-12-02-faq-1": {
-    "statut": "échec",
-    "resultats": {
-      "instagram": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 22 h : non publiée pour éviter un contenu périmé"
-      },
-      "facebook": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 22 h : non publiée pour éviter un contenu périmé"
-      },
-      "tiktok": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 22 h : non publiée pour éviter un contenu périmé"
-      }
-    }
-  },
-  "2026-12-03-reel-formats": {
-    "statut": "échec",
-    "resultats": {
-      "instagram": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 15 h : non publiée pour éviter un contenu périmé"
-      },
-      "facebook": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 15 h : non publiée pour éviter un contenu périmé"
-      },
-      "tiktok": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 15 h : non publiée pour éviter un contenu périmé"
-      },
-      "youtube": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 15 h : non publiée pour éviter un contenu périmé"
-      }
-    }
-  },
   "2026-12-04-stories": {
     "statut": "publié",
     "resultats": {
@@ -809,17 +771,9 @@
     }
   },
   "2026-12-10-stories-avis": {
-    "statut": "échec",
-    "resultats": {
-      "instagram": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 13 h : non publiée pour éviter un contenu périmé"
-      },
-      "facebook": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 13 h : non publiée pour éviter un contenu périmé"
-      }
-    }
+    "statut": "annulé",
+    "resultats": {},
+    "erreur": "Stories ratées (robot en retard), non republiées"
   },
   "2026-12-11-stories": {
     "statut": "publié",
@@ -833,23 +787,6 @@
         "statut": "publié",
         "lien": "story publiée",
         "le": "2026-12-11 11:58"
-      }
-    }
-  },
-  "2026-12-11-evenementiel": {
-    "statut": "échec",
-    "resultats": {
-      "instagram": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 17 h : non publiée pour éviter un contenu périmé"
-      },
-      "facebook": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 17 h : non publiée pour éviter un contenu périmé"
-      },
-      "tiktok": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 17 h : non publiée pour éviter un contenu périmé"
       }
     }
   },
@@ -868,34 +805,9 @@
       }
     }
   },
-  "2026-12-13-livraison-europe": {
-    "statut": "échec",
-    "resultats": {
-      "instagram": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 14 h : non publiée pour éviter un contenu périmé"
-      },
-      "facebook": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 14 h : non publiée pour éviter un contenu périmé"
-      },
-      "tiktok": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 14 h : non publiée pour éviter un contenu périmé"
-      }
-    }
-  },
   "2026-12-13-stories": {
-    "statut": "échec",
-    "resultats": {
-      "instagram": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 14 h : non publiée pour éviter un contenu périmé"
-      },
-      "facebook": {
-        "statut": "échec",
-        "erreur": "Heure dépassée de 14 h : non publiée pour éviter un contenu périmé"
-      }
-    }
+    "statut": "annulé",
+    "resultats": {},
+    "erreur": "Stories ratées (robot en retard), non republiées"
   }
 }

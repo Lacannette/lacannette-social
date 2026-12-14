@@ -4,7 +4,7 @@
   "instagram_id": "17841447637686011",
   "media_base_url": "https://lacannette.github.io/lacannette-social/",
   "fuseau": "Europe/Paris",
-  "retard_max_heures": 12,
+  "retard_max_heures": 240,
   "tentatives_max": 3,
   "alerte_jours_avant_expiration": 14,
   "acces_donnees_estime": "2027-01-30"

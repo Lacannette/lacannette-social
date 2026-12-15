@@ -47,7 +47,8 @@
     "facebook",
     "tiktok",
     "youtube"
-   ]
+   ],
+   "grille": false
   },
   {
    "id": "2026-12-18-stories",
@@ -147,7 +148,8 @@
     "facebook",
     "tiktok",
     "youtube"
-   ]
+   ],
+   "grille": false
   },
   {
    "id": "2026-12-24-stories",
@@ -194,7 +196,8 @@
     "facebook",
     "tiktok",
     "youtube"
-   ]
+   ],
+   "grille": false
   },
   {
    "id": "2026-12-26-stories",
@@ -259,7 +262,8 @@
     "facebook",
     "tiktok",
     "youtube"
-   ]
+   ],
+   "grille": false
   },
   {
    "id": "2026-12-31-stories",
@@ -292,7 +296,8 @@
     "facebook",
     "tiktok",
     "youtube"
-   ]
+   ],
+   "grille": false
   }
  ]
 }

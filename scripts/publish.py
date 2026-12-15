@@ -82,7 +82,8 @@ def publish_instagram(item, urls):
     if t == "story":
         return " | ".join(ig_publish(ig_container(u, kind="STORIES")) for u in urls)
     if t == "reel":
-        data = {"media_type": "REELS", "video_url": urls[0], "caption": text, "share_to_feed": "true"}
+        data = {"media_type": "REELS", "video_url": urls[0], "caption": text,
+                "share_to_feed": "true" if item.get("grille", True) else "false"}
         if item.get("couverture"):
             data["cover_url"] = media_url(item["couverture"])
         cid = post(f"{IG}/media", **data)["id"]

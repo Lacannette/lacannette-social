@@ -13,7 +13,6 @@
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8ueJ_oCVl/) | LaCannette Pro Touch. Un écran tactile personnalisé à votre  |
 | 2026-12-15 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/Dg8uZ3AD7MO/) | Ce sont nos clients qui en parlent le mieux. Merci à Paola,  |
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8uS23IM5F/) | Pro ou Pro Touch ? La Pro, c'est la machine simple et fiable |
-| 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8uQ_JDURv/) | The Body Club, à Porto-Vecchio, a choisi la machine LaCannet |
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8uPb_mncr/) | Votre logo, sur chaque canette. Iced latte, chai, matcha… ch |
 | 2026-12-10 | VIDEO | [ouvrir](https://www.instagram.com/reel/DgwYxtaPPmO/) | Un gobelet, personne ne le filme. Une canette, si. Transpare |
 | 2026-11-26 | VIDEO | [ouvrir](https://www.instagram.com/reel/DgNr6a7hLeA/) | Vos clients font votre pub. Une boisson dans une canette à v |

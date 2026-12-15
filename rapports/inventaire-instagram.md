@@ -5,13 +5,7 @@
 | 2026-12-10 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DgyGK2KDjC6/) | « Le rendu est impeccable, le logo est parfaitement réalisé  |
 | 2026-12-10 | VIDEO | [ouvrir](https://www.instagram.com/reel/DgwYxtaPPmO/) | Un gobelet, personne ne le filme. Une canette, si. Transpare |
 | 2026-12-08 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DgsYfXmjI3V/) | Comment ça marche ? Remplir, poser le couvercle, sceller, se |
-| 2026-12-06 | IMAGE | [ouvrir](https://www.instagram.com/p/DgnSIYsj3iF/) | Ils ont scellé leur marque. The Body Club sert ses boissons  |
-| 2026-12-03 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DgfgA0ciVtN/) | « Tout a été très professionnel du début à la fin, avec un e |
-| 2026-12-01 | IMAGE | [ouvrir](https://www.instagram.com/p/DgaCBRIEr-e/) | Offert : le kit autocollants machine. Avant, une machine bla |
-| 2026-11-30 | IMAGE | [ouvrir](https://www.instagram.com/p/DgXVCylDu7s/) | Dernier jour. Le Black Friday se termine ce soir à minuit :  |
 | 2026-11-29 | IMAGE | [ouvrir](https://www.instagram.com/p/DgUosFSDYk6/) | Votre saison 2027 commence maintenant. Commandez cet hiver : |
-| 2026-11-28 | IMAGE | [ouvrir](https://www.instagram.com/p/DgSInBHDT26/) | Encore 3 jours. −150 € sur les packs Découverte, Pro et Ultr |
-| 2026-11-27 | IMAGE | [ouvrir](https://www.instagram.com/p/DgQSFoukdke/) | Même boisson, deux contenants. 🥤  À gauche, la canette scell |
 | 2026-11-26 | VIDEO | [ouvrir](https://www.instagram.com/reel/DgNr6a7hLeA/) | Vos clients font votre pub. Une boisson dans une canette à v |
 | 2026-11-25 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DgKbRNIl5WE/) | Noël, version glacée. Le froid se vend aussi en décembre. Tr |
 | 2026-11-24 | IMAGE | [ouvrir](https://www.instagram.com/p/DgIjs0tFN3s/) | 330 ml ou 500 ml ? Le format change tout : la contenance, le |
@@ -27,3 +21,9 @@
 | 2026-11-18 | IMAGE | [ouvrir](https://www.instagram.com/p/Df4WSM6hyO2/) | L’ube du jour. 💜 La couleur qui arrête le scroll. #canettepe |
 | 2026-11-17 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/Df2eHwzMfhX/) | Commander chez LaCannette, c’est 4 étapes : vous écrivez, vo |
 | 2026-11-16 | IMAGE | [ouvrir](https://www.instagram.com/p/Dfz16ZzCaaU/) | Plus jamais à court de canettes. 📦 Réassort à votre logo : v |
+| 2026-11-15 | IMAGE | [ouvrir](https://www.instagram.com/p/DfwhB1dGT7B/) | Dernier jour ! 🎃 Ce soir minuit, fin du logo offert sur le P |
+| 2026-11-14 | IMAGE | [ouvrir](https://www.instagram.com/p/DfuDHD4Cr5h/) | Cafés, restos, hôtels, food trucks : une seule machine, quat |
+| 2026-11-13 | IMAGE | [ouvrir](https://www.instagram.com/p/DfsHgg2Cbss/) | Plus que 3 jours ! ⏳ Logo offert sur le Pack Découverte : 1  |
+| 2026-11-12 | IMAGE | [ouvrir](https://www.instagram.com/p/DfpmJJzFA9v/) | Livré au transat. ☀️ Hôtels, plages, rooftops : vos boissons |
+| 2026-11-10 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DfkcjvhJRun/) | Food truck ? Servez en canette. 🚚 Zéro fuite, 3 secondes de  |
+| 2026-11-09 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DfhLMfFAihW/) | 3 couvercles, 3 usages. 🥤 Classique pour les sodas et thés g |

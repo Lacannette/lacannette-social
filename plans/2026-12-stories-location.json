@@ -1,0 +1,82 @@
+{
+ "publications": [
+  {
+   "id": "2026-12-18-story-location-1",
+   "date": "2026-12-18 12:30",
+   "type": "story",
+   "statut": "programmé",
+   "medias": [
+    "contenu/2026-12/stories-location/s1.jpg"
+   ],
+   "plateformes": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "2026-12-21-story-location-2",
+   "date": "2026-12-21 12:30",
+   "type": "story",
+   "statut": "programmé",
+   "medias": [
+    "contenu/2026-12/stories-location/s2.jpg"
+   ],
+   "plateformes": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "2026-12-23-story-location-3",
+   "date": "2026-12-23 12:30",
+   "type": "story",
+   "statut": "programmé",
+   "medias": [
+    "contenu/2026-12/stories-location/s3.jpg"
+   ],
+   "plateformes": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "2026-12-28-story-location-4",
+   "date": "2026-12-28 12:30",
+   "type": "story",
+   "statut": "programmé",
+   "medias": [
+    "contenu/2026-12/stories-location/s4.jpg"
+   ],
+   "plateformes": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "2026-12-30-story-location-5",
+   "date": "2026-12-30 12:30",
+   "type": "story",
+   "statut": "programmé",
+   "medias": [
+    "contenu/2026-12/stories-location/s5.jpg"
+   ],
+   "plateformes": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "2027-01-04-story-location-6",
+   "date": "2027-01-04 12:30",
+   "type": "story",
+   "statut": "programmé",
+   "medias": [
+    "contenu/2026-12/stories-location/s6.jpg"
+   ],
+   "plateformes": [
+    "instagram",
+    "facebook"
+   ]
+  }
+ ]
+}

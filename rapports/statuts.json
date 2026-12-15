@@ -1,1008 +1,1038 @@
 {
- "test-tiktok-photos": {
-  "statut": "publié",
-  "resultats": {
-   "tiktok": {
-    "statut": "publié",
-    "lien": "dans ta boîte de réception TikTok, à publier",
-    "le": "2026-11-16 14:54"
-   }
+  "test-tiktok-photos": {
+    "statut": "publié",
+    "resultats": {
+      "tiktok": {
+        "statut": "publié",
+        "lien": "dans ta boîte de réception TikTok, à publier",
+        "le": "2026-11-16 14:54"
+      }
+    }
+  },
+  "test-tiktok-video": {
+    "statut": "publié",
+    "resultats": {
+      "tiktok": {
+        "statut": "publié",
+        "lien": "dans ta boîte de réception TikTok, à publier",
+        "le": "2026-11-16 14:54"
+      }
+    }
+  },
+  "2026-11-18-test-reel-gobelet": {
+    "statut": "publié",
+    "resultats": {
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-18 12:43"
+      },
+      "youtube": {
+        "statut": "publié",
+        "lien": "https://www.youtube.com/watch?v=aAKx0E3lZ-M",
+        "le": "2026-11-18 12:43"
+      }
+    }
+  },
+  "test-couverture-tiktok": {
+    "statut": "programmé",
+    "resultats": {
+      "tiktok": {
+        "statut": "nouvel essai",
+        "erreur": "Zernio refuse : TikTok business accounts publish videos as public only: /business/video/publish/ has no privacy setting. Use privacy_level PUBLIC_TO_EVERYONE, or draft: true to send the video to the TikTok app drafts and pick the audience there. Photo posts keep their privacy levels. (HTTP 400)",
+        "tentatives": 1
+      }
+    }
+  },
+  "test-couverture-tiktok-2": {
+    "statut": "publié",
+    "resultats": {
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-18 13:46"
+      }
+    }
+  },
+  "2026-11-18-a-la-une-devis": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4033245123344691127 | https://www.instagram.com/stories/lacanettte/4033245290412240004 | https://www.instagram.com/stories/lacanettte/4033245451054026869 | https://www.instagram.com/stories/lacanettte/4033245618373251278",
+        "le": "2026-11-18 17:46"
+      }
+    }
+  },
+  "2026-11-18-a-la-une-evenements": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4033246124056199359 | https://www.instagram.com/stories/lacanettte/4033246288909150187 | https://www.instagram.com/stories/lacanettte/4033246444090023675 | https://www.instagram.com/stories/lacanettte/4033246597777668995",
+        "le": "2026-11-18 17:48"
+      }
+    }
+  },
+  "2026-11-18-a-la-une-best-sellers": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4033262306578627362 | https://www.instagram.com/stories/lacanettte/4033262463932139780 | https://www.instagram.com/stories/lacanettte/4033262542290123796 | https://www.instagram.com/stories/lacanettte/4033262666256264978",
+        "le": "2026-11-18 18:20"
+      }
+    }
+  },
+  "2026-11-18-a-la-une-concept": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4033266715706480930 | https://www.instagram.com/stories/lacanettte/4033266872405659567 | https://www.instagram.com/stories/lacanettte/4033266945957026709 | https://www.instagram.com/stories/lacanettte/4033267130011435679",
+        "le": "2026-11-18 18:29"
+      }
+    }
+  },
+  "2026-11-18-a-la-une-machine": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4033267289940248223 | https://www.instagram.com/stories/lacanettte/4033267445909640351 | https://www.instagram.com/stories/lacanettte/4033267523445551373 | https://www.instagram.com/stories/lacanettte/4033267592819373113",
+        "le": "2026-11-18 18:30"
+      }
+    }
+  },
+  "2026-11-20-reel-3-secondes": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/Df-MmoIlI3D/",
+        "le": "2026-11-20 18:31"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/2647165512391306",
+        "le": "2026-11-20 18:31"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-20 18:32"
+      },
+      "youtube": {
+        "statut": "publié",
+        "lien": "https://www.youtube.com/watch?v=8LWoBGICpfg",
+        "le": "2026-11-20 18:32"
+      }
+    }
+  },
+  "2026-11-21-comparaison": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgA2HBeF0Nh/",
+        "le": "2026-11-21 19:12"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122137606815340795",
+        "le": "2026-11-21 19:12"
+      }
+    }
+  },
+  "2026-11-26-teaser-bf": {
+    "statut": "annulé"
+  },
+  "2026-11-22-story-bf": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4036105560180768016",
+        "le": "2026-11-22 16:28"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-22 16:28"
+      }
+    }
+  },
+  "2026-11-25-stories": {
+    "statut": "annulé"
+  },
+  "2026-11-23-story-bf": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4036611593144317560",
+        "le": "2026-11-23 09:13"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-23 09:13"
+      }
+    }
+  },
+  "2026-11-27-black-friday": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgFdaeoDB2d/",
+        "le": "2026-11-23 14:12"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122137956207340795",
+        "le": "2026-11-23 12:54"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-23 12:54"
+      }
+    }
+  },
+  "2026-11-23-reel-3-etapes": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/DgF-UDyANwm/",
+        "le": "2026-11-23 19:00"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/1104322119329721",
+        "le": "2026-11-23 19:00"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-23 19:01"
+      },
+      "youtube": {
+        "statut": "publié",
+        "lien": "https://www.youtube.com/watch?v=0FTqLGKf09Q",
+        "le": "2026-11-23 19:01"
+      }
+    }
+  },
+  "2026-11-24-story-bf": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4037351182024683333",
+        "le": "2026-11-24 09:43"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-24 09:43"
+      }
+    }
+  },
+  "2026-11-24-sondage-format": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgIjs0tFN3s/",
+        "le": "2026-11-24 19:05"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122138204919340795",
+        "le": "2026-11-24 19:05"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-24 19:05"
+      }
+    }
+  },
+  "2026-11-25-story-bf": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4038087637642087651",
+        "le": "2026-11-25 10:06"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-25 10:06"
+      }
+    }
+  },
+  "2026-11-25-noel-glace": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgKbRNIl5WE/",
+        "le": "2026-11-25 12:30"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122138363241340795",
+        "le": "2026-11-25 12:30"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-25 12:30"
+      }
+    }
+  },
+  "2026-11-26-story-bf": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4038787342139634577",
+        "le": "2026-11-26 09:16"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-26 09:16"
+      }
+    }
+  },
+  "2026-11-26-reel-vos-clients": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/DgNr6a7hLeA/",
+        "le": "2026-11-26 18:53"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/1451337510310701",
+        "le": "2026-11-26 18:53"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-26 18:54"
+      },
+      "youtube": {
+        "statut": "publié",
+        "lien": "https://www.youtube.com/watch?v=aogPP_wr_IQ",
+        "le": "2026-11-26 18:54"
+      }
+    }
+  },
+  "2026-11-27-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4039501245362758607 | https://www.instagram.com/stories/lacanettte/4039501307764900931 | https://www.instagram.com/stories/lacanettte/4039501391810404923",
+        "le": "2026-11-27 08:55"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-27 08:55"
+      }
+    }
+  },
+  "2026-11-27-story-bf": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4039534394590724823",
+        "le": "2026-11-27 10:00"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-27 10:00"
+      }
+    }
+  },
+  "2026-11-27-canette-vs-gobelet": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgQSFoukdke/",
+        "le": "2026-11-27 19:05"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122138770005340795",
+        "le": "2026-11-27 19:05"
+      }
+    }
+  },
+  "2026-11-28-story-bf": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4040240773366343202",
+        "le": "2026-11-28 09:24"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-28 09:24"
+      }
+    }
+  },
+  "2026-11-28-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4040301141522465789 | https://www.instagram.com/stories/lacanettte/4040301215652602035 | https://www.instagram.com/stories/lacanettte/4040301382837586821",
+        "le": "2026-11-28 11:24"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-28 11:25"
+      }
+    }
+  },
+  "2026-11-28-bf-rappel": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgSInBHDT26/",
+        "le": "2026-11-28 12:21"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122138890617340795",
+        "le": "2026-11-28 12:21"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-28 12:21"
+      }
+    }
+  },
+  "2026-11-29-story-bf": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4040972341395420636",
+        "le": "2026-11-29 09:38"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-29 09:38"
+      }
+    }
+  },
+  "2026-11-29-saison-2027": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgUosFSDYk6/",
+        "le": "2026-11-29 11:40"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122139047367340795",
+        "le": "2026-11-29 11:40"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-29 11:40"
+      }
+    }
+  },
+  "2026-11-29-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4041034088512816501 | https://www.instagram.com/stories/lacanettte/4041034253844551081 | https://www.instagram.com/stories/lacanettte/4041034336924940581",
+        "le": "2026-11-29 11:41"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-29 11:41"
+      }
+    }
+  },
+  "2026-11-30-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4041663940811268957 | https://www.instagram.com/stories/lacanettte/4041664026416838053 | https://www.instagram.com/stories/lacanettte/4041664093743927088",
+        "le": "2026-11-30 08:32"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-30 08:32"
+      }
+    }
+  },
+  "2026-11-30-story-bf": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4041715579454627200",
+        "le": "2026-11-30 10:14"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-11-30 10:14"
+      }
+    }
+  },
+  "2026-11-30-dernier-jour": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgXVCylDu7s/",
+        "le": "2026-11-30 12:45"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122139226821340795",
+        "le": "2026-11-30 12:45"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-11-30 12:46"
+      }
+    }
+  },
+  "2026-12-01-kit-offert": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgaCBRIEr-e/",
+        "le": "2026-12-01 13:57"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122139399033340795",
+        "le": "2026-12-01 13:57"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-01 13:57"
+      }
+    }
+  },
+  "2026-12-02-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4043282666740289025 | https://www.instagram.com/stories/lacanettte/4043282740158601969 | https://www.instagram.com/stories/lacanettte/4043282808382494924",
+        "le": "2026-12-02 14:08"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-02 14:08"
+      }
+    }
+  },
+  "2026-12-03-avis-mana": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgfgA0ciVtN/",
+        "le": "2026-12-03 16:55"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122139759051340795",
+        "le": "2026-12-03 16:55"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-03 16:56"
+      }
+    }
+  },
+  "2026-12-03-stories-avis": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4044092198225300505 | https://www.instagram.com/stories/lacanettte/4044092286136672001",
+        "le": "2026-12-03 16:56"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-03 16:56"
+      }
+    }
+  },
+  "2026-12-04-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4044604835689636229 | https://www.instagram.com/stories/lacanettte/4044604906396272081 | https://www.instagram.com/stories/lacanettte/4044605059027014985",
+        "le": "2026-12-04 09:55"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-04 09:55"
+      }
+    }
+  },
+  "2026-12-04-canette-du-mois": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgiSMJKDcNX/",
+        "le": "2026-12-04 18:52"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122139946797340795",
+        "le": "2026-12-04 18:52"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-04 18:53"
+      }
+    }
+  },
+  "2026-12-05-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4045600824109271501 | https://www.instagram.com/stories/lacanettte/4045601005244476153 | https://www.instagram.com/stories/lacanettte/4045601177714257699",
+        "le": "2026-12-05 18:54"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-05 18:55"
+      }
+    }
+  },
+  "2026-12-06-the-body-club": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgnSIYsj3iF/",
+        "le": "2026-12-06 17:28"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122140204323340795",
+        "le": "2026-12-06 17:28"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-06 17:28"
+      }
+    }
+  },
+  "2026-12-06-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4046282907932626096 | https://www.instagram.com/stories/lacanettte/4046283078817002323 | https://www.instagram.com/stories/lacanettte/4046283245641229135",
+        "le": "2026-12-06 17:29"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-06 17:30"
+      }
+    }
+  },
+  "2026-12-07-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4046978435323160919 | https://www.instagram.com/stories/lacanettte/4046978591728768706 | https://www.instagram.com/stories/lacanettte/4046978742027477069",
+        "le": "2026-12-07 16:31"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-07 16:31"
+      }
+    }
+  },
+  "2026-12-08-comment-ca-marche": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgsYfXmjI3V/",
+        "le": "2026-12-08 17:00"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122140496649340795",
+        "le": "2026-12-08 17:00"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-08 17:00"
+      }
+    }
+  },
+  "2026-12-09-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4048400967086798227 | https://www.instagram.com/stories/lacanettte/4048401145386544930 | https://www.instagram.com/stories/lacanettte/4048401218476772436",
+        "le": "2026-12-09 15:37"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-09 15:37"
+      }
+    }
+  },
+  "2026-12-09-reel-gobelet": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/DgwYxtaPPmO/",
+        "le": "2026-12-10 06:20"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/1177843698441193",
+        "le": "2026-12-10 06:20"
+      }
+    }
+  },
+  "2026-12-10-avis-body-club": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/DgyGK2KDjC6/",
+        "le": "2026-12-10 22:15"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122140823973340795",
+        "le": "2026-12-10 22:15"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-10 22:15"
+      }
+    }
+  },
+  "2026-12-10-stories-avis": {
+    "statut": "annulé",
+    "resultats": {},
+    "erreur": "Stories ratées (robot en retard), non republiées"
+  },
+  "2026-12-11-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4049740113428427787 | https://www.instagram.com/stories/lacanettte/4049740282064657020 | https://www.instagram.com/stories/lacanettte/4049740363627051398",
+        "le": "2026-12-11 11:58"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-11 11:58"
+      }
+    }
+  },
+  "2026-12-12-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4050730034268164476 | https://www.instagram.com/stories/lacanettte/4050730200522021305 | https://www.instagram.com/stories/lacanettte/4050730362782866905",
+        "le": "2026-12-12 20:45"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-12 20:45"
+      }
+    }
+  },
+  "2026-12-13-stories": {
+    "statut": "annulé",
+    "resultats": {},
+    "erreur": "Stories ratées (robot en retard), non republiées"
+  },
+  "2026-12-14-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4051997215472431666 | https://www.instagram.com/stories/lacanettte/4051997301858276901 | https://www.instagram.com/stories/lacanettte/4051997372774638930",
+        "le": "2026-12-14 14:42"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-14 14:42"
+      }
+    }
+  },
+  "2026-12-15-feed-01-logo": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8uPb_mncr/",
+        "le": "2026-12-15 01:17"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141469933340795",
+        "le": "2026-12-15 01:18"
+      }
+    }
+  },
+  "2026-12-15-feed-02-tbc": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8uQ_JDURv/",
+        "le": "2026-12-15 01:18"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141470029340795",
+        "le": "2026-12-15 01:18"
+      }
+    }
+  },
+  "2026-12-15-feed-03-cmp": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8uS23IM5F/",
+        "le": "2026-12-15 01:18"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141470215340795",
+        "le": "2026-12-15 01:18"
+      }
+    }
+  },
+  "2026-12-15-feed-04-avis": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8uZ3AD7MO/",
+        "le": "2026-12-15 01:19"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141470575340795",
+        "le": "2026-12-15 01:19"
+      }
+    }
+  },
+  "2026-12-15-feed-05-touch": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8ueJ_oCVl/",
+        "le": "2026-12-15 01:20"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141470749340795",
+        "le": "2026-12-15 01:20"
+      }
+    }
+  },
+  "2026-12-15-feed-06-couv": {
+    "statut": "publié",
+    "resultats": {
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141470839340795",
+        "le": "2026-12-15 01:20"
+      },
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8wejYDcmP/",
+        "le": "2026-12-15 01:37"
+      }
+    }
+  },
+  "2026-12-15-feed-07-pro": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8uiHOIOsh/",
+        "le": "2026-12-15 01:20"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141470995340795",
+        "le": "2026-12-15 01:20"
+      }
+    }
+  },
+  "2026-12-15-feed-08-formats": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8ujhpILC_/",
+        "le": "2026-12-15 01:20"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141471145340795",
+        "le": "2026-12-15 01:20"
+      }
+    }
+  },
+  "2026-12-15-feed-09-vs": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8umYpIDjI/",
+        "le": "2026-12-15 01:21"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141471373340795",
+        "le": "2026-12-15 01:21"
+      }
+    }
+  },
+  "2026-12-15-feed-10-loc": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8upIcII5q/",
+        "le": "2026-12-15 01:21"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/1144589285401841_122141471589340795",
+        "le": "2026-12-15 01:21"
+      }
+    }
+  },
+  "2026-12-15-feed-11-epingle-3": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8usBOpdZB/",
+        "le": "2026-12-15 01:21"
+      }
+    }
+  },
+  "2026-12-15-feed-12-epingle-2": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8utb-iVXV/",
+        "le": "2026-12-15 01:22"
+      }
+    }
+  },
+  "2026-12-15-feed-13-epingle-1": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/p/Dg8uuhcDl2g/",
+        "le": "2026-12-15 01:22"
+      }
+    }
+  },
+  "2026-12-02-faq-1": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4052640387713947595 | https://www.instagram.com/stories/lacanettte/4052640545814073165 | https://www.instagram.com/stories/lacanettte/4052640707336708971 | https://www.instagram.com/stories/lacanettte/4052640870847429001 | https://www.instagram.com/stories/lacanettte/4052641027118848087 | https://www.instagram.com/stories/lacanettte/4052641195201358336",
+        "le": "2026-12-15 12:01"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-15 12:02"
+      }
+    }
+  },
+  "2026-12-15-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4052641587242926280 | https://www.instagram.com/stories/lacanettte/4052641749302453430 | https://www.instagram.com/stories/lacanettte/4052641821058655723",
+        "le": "2026-12-15 12:03"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-15 12:03"
+      }
+    }
   }
- },
- "test-tiktok-video": {
-  "statut": "publié",
-  "resultats": {
-   "tiktok": {
-    "statut": "publié",
-    "lien": "dans ta boîte de réception TikTok, à publier",
-    "le": "2026-11-16 14:54"
-   }
-  }
- },
- "2026-11-18-test-reel-gobelet": {
-  "statut": "publié",
-  "resultats": {
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-18 12:43"
-   },
-   "youtube": {
-    "statut": "publié",
-    "lien": "https://www.youtube.com/watch?v=aAKx0E3lZ-M",
-    "le": "2026-11-18 12:43"
-   }
-  }
- },
- "test-couverture-tiktok": {
-  "statut": "programmé",
-  "resultats": {
-   "tiktok": {
-    "statut": "nouvel essai",
-    "erreur": "Zernio refuse : TikTok business accounts publish videos as public only: /business/video/publish/ has no privacy setting. Use privacy_level PUBLIC_TO_EVERYONE, or draft: true to send the video to the TikTok app drafts and pick the audience there. Photo posts keep their privacy levels. (HTTP 400)",
-    "tentatives": 1
-   }
-  }
- },
- "test-couverture-tiktok-2": {
-  "statut": "publié",
-  "resultats": {
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-18 13:46"
-   }
-  }
- },
- "2026-11-18-a-la-une-devis": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4033245123344691127 | https://www.instagram.com/stories/lacanettte/4033245290412240004 | https://www.instagram.com/stories/lacanettte/4033245451054026869 | https://www.instagram.com/stories/lacanettte/4033245618373251278",
-    "le": "2026-11-18 17:46"
-   }
-  }
- },
- "2026-11-18-a-la-une-evenements": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4033246124056199359 | https://www.instagram.com/stories/lacanettte/4033246288909150187 | https://www.instagram.com/stories/lacanettte/4033246444090023675 | https://www.instagram.com/stories/lacanettte/4033246597777668995",
-    "le": "2026-11-18 17:48"
-   }
-  }
- },
- "2026-11-18-a-la-une-best-sellers": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4033262306578627362 | https://www.instagram.com/stories/lacanettte/4033262463932139780 | https://www.instagram.com/stories/lacanettte/4033262542290123796 | https://www.instagram.com/stories/lacanettte/4033262666256264978",
-    "le": "2026-11-18 18:20"
-   }
-  }
- },
- "2026-11-18-a-la-une-concept": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4033266715706480930 | https://www.instagram.com/stories/lacanettte/4033266872405659567 | https://www.instagram.com/stories/lacanettte/4033266945957026709 | https://www.instagram.com/stories/lacanettte/4033267130011435679",
-    "le": "2026-11-18 18:29"
-   }
-  }
- },
- "2026-11-18-a-la-une-machine": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4033267289940248223 | https://www.instagram.com/stories/lacanettte/4033267445909640351 | https://www.instagram.com/stories/lacanettte/4033267523445551373 | https://www.instagram.com/stories/lacanettte/4033267592819373113",
-    "le": "2026-11-18 18:30"
-   }
-  }
- },
- "2026-11-20-reel-3-secondes": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/reel/Df-MmoIlI3D/",
-    "le": "2026-11-20 18:31"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/reel/2647165512391306",
-    "le": "2026-11-20 18:31"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-20 18:32"
-   },
-   "youtube": {
-    "statut": "publié",
-    "lien": "https://www.youtube.com/watch?v=8LWoBGICpfg",
-    "le": "2026-11-20 18:32"
-   }
-  }
- },
- "2026-11-21-comparaison": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgA2HBeF0Nh/",
-    "le": "2026-11-21 19:12"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122137606815340795",
-    "le": "2026-11-21 19:12"
-   }
-  }
- },
- "2026-11-26-teaser-bf": {
-  "statut": "annulé"
- },
- "2026-11-22-story-bf": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4036105560180768016",
-    "le": "2026-11-22 16:28"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-22 16:28"
-   }
-  }
- },
- "2026-11-25-stories": {
-  "statut": "annulé"
- },
- "2026-11-23-story-bf": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4036611593144317560",
-    "le": "2026-11-23 09:13"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-23 09:13"
-   }
-  }
- },
- "2026-11-27-black-friday": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgFdaeoDB2d/",
-    "le": "2026-11-23 14:12"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122137956207340795",
-    "le": "2026-11-23 12:54"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-23 12:54"
-   }
-  }
- },
- "2026-11-23-reel-3-etapes": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/reel/DgF-UDyANwm/",
-    "le": "2026-11-23 19:00"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/reel/1104322119329721",
-    "le": "2026-11-23 19:00"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-23 19:01"
-   },
-   "youtube": {
-    "statut": "publié",
-    "lien": "https://www.youtube.com/watch?v=0FTqLGKf09Q",
-    "le": "2026-11-23 19:01"
-   }
-  }
- },
- "2026-11-24-story-bf": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4037351182024683333",
-    "le": "2026-11-24 09:43"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-24 09:43"
-   }
-  }
- },
- "2026-11-24-sondage-format": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgIjs0tFN3s/",
-    "le": "2026-11-24 19:05"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122138204919340795",
-    "le": "2026-11-24 19:05"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-24 19:05"
-   }
-  }
- },
- "2026-11-25-story-bf": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4038087637642087651",
-    "le": "2026-11-25 10:06"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-25 10:06"
-   }
-  }
- },
- "2026-11-25-noel-glace": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgKbRNIl5WE/",
-    "le": "2026-11-25 12:30"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122138363241340795",
-    "le": "2026-11-25 12:30"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-25 12:30"
-   }
-  }
- },
- "2026-11-26-story-bf": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4038787342139634577",
-    "le": "2026-11-26 09:16"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-26 09:16"
-   }
-  }
- },
- "2026-11-26-reel-vos-clients": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/reel/DgNr6a7hLeA/",
-    "le": "2026-11-26 18:53"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/reel/1451337510310701",
-    "le": "2026-11-26 18:53"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-26 18:54"
-   },
-   "youtube": {
-    "statut": "publié",
-    "lien": "https://www.youtube.com/watch?v=aogPP_wr_IQ",
-    "le": "2026-11-26 18:54"
-   }
-  }
- },
- "2026-11-27-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4039501245362758607 | https://www.instagram.com/stories/lacanettte/4039501307764900931 | https://www.instagram.com/stories/lacanettte/4039501391810404923",
-    "le": "2026-11-27 08:55"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-27 08:55"
-   }
-  }
- },
- "2026-11-27-story-bf": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4039534394590724823",
-    "le": "2026-11-27 10:00"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-27 10:00"
-   }
-  }
- },
- "2026-11-27-canette-vs-gobelet": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgQSFoukdke/",
-    "le": "2026-11-27 19:05"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122138770005340795",
-    "le": "2026-11-27 19:05"
-   }
-  }
- },
- "2026-11-28-story-bf": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4040240773366343202",
-    "le": "2026-11-28 09:24"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-28 09:24"
-   }
-  }
- },
- "2026-11-28-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4040301141522465789 | https://www.instagram.com/stories/lacanettte/4040301215652602035 | https://www.instagram.com/stories/lacanettte/4040301382837586821",
-    "le": "2026-11-28 11:24"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-28 11:25"
-   }
-  }
- },
- "2026-11-28-bf-rappel": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgSInBHDT26/",
-    "le": "2026-11-28 12:21"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122138890617340795",
-    "le": "2026-11-28 12:21"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-28 12:21"
-   }
-  }
- },
- "2026-11-29-story-bf": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4040972341395420636",
-    "le": "2026-11-29 09:38"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-29 09:38"
-   }
-  }
- },
- "2026-11-29-saison-2027": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgUosFSDYk6/",
-    "le": "2026-11-29 11:40"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122139047367340795",
-    "le": "2026-11-29 11:40"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-29 11:40"
-   }
-  }
- },
- "2026-11-29-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4041034088512816501 | https://www.instagram.com/stories/lacanettte/4041034253844551081 | https://www.instagram.com/stories/lacanettte/4041034336924940581",
-    "le": "2026-11-29 11:41"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-29 11:41"
-   }
-  }
- },
- "2026-11-30-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4041663940811268957 | https://www.instagram.com/stories/lacanettte/4041664026416838053 | https://www.instagram.com/stories/lacanettte/4041664093743927088",
-    "le": "2026-11-30 08:32"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-30 08:32"
-   }
-  }
- },
- "2026-11-30-story-bf": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4041715579454627200",
-    "le": "2026-11-30 10:14"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-11-30 10:14"
-   }
-  }
- },
- "2026-11-30-dernier-jour": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgXVCylDu7s/",
-    "le": "2026-11-30 12:45"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122139226821340795",
-    "le": "2026-11-30 12:45"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-11-30 12:46"
-   }
-  }
- },
- "2026-12-01-kit-offert": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgaCBRIEr-e/",
-    "le": "2026-12-01 13:57"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122139399033340795",
-    "le": "2026-12-01 13:57"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-12-01 13:57"
-   }
-  }
- },
- "2026-12-02-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4043282666740289025 | https://www.instagram.com/stories/lacanettte/4043282740158601969 | https://www.instagram.com/stories/lacanettte/4043282808382494924",
-    "le": "2026-12-02 14:08"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-02 14:08"
-   }
-  }
- },
- "2026-12-03-avis-mana": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgfgA0ciVtN/",
-    "le": "2026-12-03 16:55"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122139759051340795",
-    "le": "2026-12-03 16:55"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-12-03 16:56"
-   }
-  }
- },
- "2026-12-03-stories-avis": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4044092198225300505 | https://www.instagram.com/stories/lacanettte/4044092286136672001",
-    "le": "2026-12-03 16:56"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-03 16:56"
-   }
-  }
- },
- "2026-12-04-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4044604835689636229 | https://www.instagram.com/stories/lacanettte/4044604906396272081 | https://www.instagram.com/stories/lacanettte/4044605059027014985",
-    "le": "2026-12-04 09:55"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-04 09:55"
-   }
-  }
- },
- "2026-12-04-canette-du-mois": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgiSMJKDcNX/",
-    "le": "2026-12-04 18:52"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122139946797340795",
-    "le": "2026-12-04 18:52"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-12-04 18:53"
-   }
-  }
- },
- "2026-12-05-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4045600824109271501 | https://www.instagram.com/stories/lacanettte/4045601005244476153 | https://www.instagram.com/stories/lacanettte/4045601177714257699",
-    "le": "2026-12-05 18:54"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-05 18:55"
-   }
-  }
- },
- "2026-12-06-the-body-club": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgnSIYsj3iF/",
-    "le": "2026-12-06 17:28"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122140204323340795",
-    "le": "2026-12-06 17:28"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-12-06 17:28"
-   }
-  }
- },
- "2026-12-06-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4046282907932626096 | https://www.instagram.com/stories/lacanettte/4046283078817002323 | https://www.instagram.com/stories/lacanettte/4046283245641229135",
-    "le": "2026-12-06 17:29"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-06 17:30"
-   }
-  }
- },
- "2026-12-07-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4046978435323160919 | https://www.instagram.com/stories/lacanettte/4046978591728768706 | https://www.instagram.com/stories/lacanettte/4046978742027477069",
-    "le": "2026-12-07 16:31"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-07 16:31"
-   }
-  }
- },
- "2026-12-08-comment-ca-marche": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgsYfXmjI3V/",
-    "le": "2026-12-08 17:00"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122140496649340795",
-    "le": "2026-12-08 17:00"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-12-08 17:00"
-   }
-  }
- },
- "2026-12-09-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4048400967086798227 | https://www.instagram.com/stories/lacanettte/4048401145386544930 | https://www.instagram.com/stories/lacanettte/4048401218476772436",
-    "le": "2026-12-09 15:37"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-09 15:37"
-   }
-  }
- },
- "2026-12-09-reel-gobelet": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/reel/DgwYxtaPPmO/",
-    "le": "2026-12-10 06:20"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/reel/1177843698441193",
-    "le": "2026-12-10 06:20"
-   }
-  }
- },
- "2026-12-10-avis-body-club": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/DgyGK2KDjC6/",
-    "le": "2026-12-10 22:15"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122140823973340795",
-    "le": "2026-12-10 22:15"
-   },
-   "tiktok": {
-    "statut": "publié",
-    "lien": "publié via Zernio",
-    "le": "2026-12-10 22:15"
-   }
-  }
- },
- "2026-12-10-stories-avis": {
-  "statut": "annulé",
-  "resultats": {},
-  "erreur": "Stories ratées (robot en retard), non republiées"
- },
- "2026-12-11-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4049740113428427787 | https://www.instagram.com/stories/lacanettte/4049740282064657020 | https://www.instagram.com/stories/lacanettte/4049740363627051398",
-    "le": "2026-12-11 11:58"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-11 11:58"
-   }
-  }
- },
- "2026-12-12-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4050730034268164476 | https://www.instagram.com/stories/lacanettte/4050730200522021305 | https://www.instagram.com/stories/lacanettte/4050730362782866905",
-    "le": "2026-12-12 20:45"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-12 20:45"
-   }
-  }
- },
- "2026-12-13-stories": {
-  "statut": "annulé",
-  "resultats": {},
-  "erreur": "Stories ratées (robot en retard), non republiées"
- },
- "2026-12-14-stories": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/stories/lacanettte/4051997215472431666 | https://www.instagram.com/stories/lacanettte/4051997301858276901 | https://www.instagram.com/stories/lacanettte/4051997372774638930",
-    "le": "2026-12-14 14:42"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "story publiée",
-    "le": "2026-12-14 14:42"
-   }
-  }
- },
- "2026-12-15-feed-01-logo": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8uPb_mncr/",
-    "le": "2026-12-15 01:17"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141469933340795",
-    "le": "2026-12-15 01:18"
-   }
-  }
- },
- "2026-12-15-feed-02-tbc": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8uQ_JDURv/",
-    "le": "2026-12-15 01:18"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141470029340795",
-    "le": "2026-12-15 01:18"
-   }
-  }
- },
- "2026-12-15-feed-03-cmp": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8uS23IM5F/",
-    "le": "2026-12-15 01:18"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141470215340795",
-    "le": "2026-12-15 01:18"
-   }
-  }
- },
- "2026-12-15-feed-04-avis": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8uZ3AD7MO/",
-    "le": "2026-12-15 01:19"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141470575340795",
-    "le": "2026-12-15 01:19"
-   }
-  }
- },
- "2026-12-15-feed-05-touch": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8ueJ_oCVl/",
-    "le": "2026-12-15 01:20"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141470749340795",
-    "le": "2026-12-15 01:20"
-   }
-  }
- },
- "2026-12-15-feed-06-couv": {
-  "statut": "publié",
-  "resultats": {
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141470839340795",
-    "le": "2026-12-15 01:20"
-   },
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8wejYDcmP/",
-    "le": "2026-12-15 01:37"
-   }
-  }
- },
- "2026-12-15-feed-07-pro": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8uiHOIOsh/",
-    "le": "2026-12-15 01:20"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141470995340795",
-    "le": "2026-12-15 01:20"
-   }
-  }
- },
- "2026-12-15-feed-08-formats": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8ujhpILC_/",
-    "le": "2026-12-15 01:20"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141471145340795",
-    "le": "2026-12-15 01:20"
-   }
-  }
- },
- "2026-12-15-feed-09-vs": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8umYpIDjI/",
-    "le": "2026-12-15 01:21"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141471373340795",
-    "le": "2026-12-15 01:21"
-   }
-  }
- },
- "2026-12-15-feed-10-loc": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8upIcII5q/",
-    "le": "2026-12-15 01:21"
-   },
-   "facebook": {
-    "statut": "publié",
-    "lien": "https://www.facebook.com/1144589285401841_122141471589340795",
-    "le": "2026-12-15 01:21"
-   }
-  }
- },
- "2026-12-15-feed-11-epingle-3": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8usBOpdZB/",
-    "le": "2026-12-15 01:21"
-   }
-  }
- },
- "2026-12-15-feed-12-epingle-2": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8utb-iVXV/",
-    "le": "2026-12-15 01:22"
-   }
-  }
- },
- "2026-12-15-feed-13-epingle-1": {
-  "statut": "publié",
-  "resultats": {
-   "instagram": {
-    "statut": "publié",
-    "lien": "https://www.instagram.com/p/Dg8uuhcDl2g/",
-    "le": "2026-12-15 01:22"
-   }
-  }
- }
 }

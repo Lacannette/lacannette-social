@@ -1061,5 +1061,30 @@
         "le": "2026-12-16 16:55"
       }
     }
+  },
+  "2026-12-16-reel-machine": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/DhBu1BWoWq3/",
+        "le": "2026-12-16 23:59"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/29600331602908895",
+        "le": "2026-12-16 23:59"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-17 00:00"
+      },
+      "youtube": {
+        "statut": "publié",
+        "lien": "https://www.youtube.com/watch?v=ycdWRei4zi0",
+        "le": "2026-12-17 00:00"
+      }
+    }
   }
 }

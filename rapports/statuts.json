@@ -1034,5 +1034,17 @@
         "le": "2026-12-15 12:03"
       }
     }
+  },
+  "2026-12-19-reel-location": {
+    "statut": "en pause"
+  },
+  "2026-12-25-joyeux-noel": {
+    "statut": "annulé"
+  },
+  "2026-12-29-reel-comptoir": {
+    "statut": "annulé"
+  },
+  "2026-12-31-bonne-annee": {
+    "statut": "annulé"
   }
 }

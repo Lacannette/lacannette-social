@@ -1046,5 +1046,20 @@
   },
   "2026-12-31-bonne-annee": {
     "statut": "annulé"
+  },
+  "2026-12-16-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4053513716481231273 | https://www.instagram.com/stories/lacanettte/4053513798824035846 | https://www.instagram.com/stories/lacanettte/4053513892138918220",
+        "le": "2026-12-16 16:55"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-16 16:55"
+      }
+    }
   }
 }

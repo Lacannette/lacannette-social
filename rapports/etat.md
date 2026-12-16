@@ -1,4 +1,4 @@
-# État du robot — 16/12/2026 04:17
+# État du robot — 16/12/2026 04:26
 
 - Connexion Facebook : Vérifié (LaCannette)
 - Instagram : Vérifié (@lacanettte — 223 abonnés, 12 publications)
@@ -7,4 +7,4 @@
 - TikTok : Vérifié (Lacannette) — autorisation jusqu'au 16/11/2027 (dans 335 jours)
 - TikTok (Zernio, publication automatique) : Vérifié (@lacanettte)
 - YouTube (Zernio, publication automatique) : Vérifié (@lacannette-o3y)
-- Calendrier : 81 publication(s) programmée(s), Vérifié
+- Calendrier : 80 publication(s) programmée(s), Vérifié

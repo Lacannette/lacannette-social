@@ -1,40 +1,76 @@
 {
- "publications": [
-  {
-   "id": "2026-12-03-reel-formats",
-   "date": "2026-12-17 18:30",
-   "type": "reel",
-   "texte": "Quel format pour vos boissons ?\n250 ml, 330 ml courte ou slim, 500 ml courte ou slim. Nos best-sellers sont la 330 ml courte et la 500 ml slim. Trois couvercles au choix, tous à votre logo.\nDites-nous ce que vous servez sur WhatsApp au 06 26 94 09 51, on vous conseille le bon format.\n\n#canette #packaging #lacannette",
-   "statut": "programmé",
-   "medias": [
-    "contenu/2026-12/2026-12-03-reel-formats/04.mp4"
-   ],
-   "couverture": "contenu/2026-12/2026-12-03-reel-formats/couverture2.jpg",
-   "plateformes": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "grille": false
-  },
-  {
-   "id": "2026-12-19-reel-location",
-   "date": "2026-12-19 18:30",
-   "type": "reel",
-   "texte": "Nouveau chez LaCannette, la location longue durée.\nVotre machine à sceller et vos premières canettes à votre logo, dès 45 € par mois. De quoi vous équiper sans sortir tout le budget d'un coup.\nFaites votre simulation gratuite sur lacannette.fr/location-longue-duree, on vous répond sur WhatsApp au 06 26 94 09 51.\nRéservé aux professionnels, sous réserve d'acceptation du dossier.\n\n#location #coffeeshop #lacannette #canettepersonnalisee",
-   "statut": "en pause",
-   "medias": [
-    "contenu/2026-12/2026-12-19-reel-location/01.mp4"
-   ],
-   "couverture": "contenu/2026-12/2026-12-19-reel-location/couverture.jpg",
-   "plateformes": [
-    "instagram",
-    "facebook",
-    "tiktok",
-    "youtube"
-   ],
-   "grille": false
-  }
- ]
+  "publications": [
+    {
+      "id": "2026-12-03-reel-formats",
+      "date": "2026-12-17 18:30",
+      "type": "reel",
+      "texte": "Quel format pour vos boissons ?\n250 ml, 330 ml courte ou slim, 500 ml courte ou slim. Nos best-sellers sont la 330 ml courte et la 500 ml slim. Trois couvercles au choix, tous à votre logo.\nDites-nous ce que vous servez sur WhatsApp au 06 26 94 09 51, on vous conseille le bon format.\n\n#canette #packaging #lacannette",
+      "statut": "programmé",
+      "medias": [
+        "contenu/2026-12/2026-12-03-reel-formats/04.mp4"
+      ],
+      "couverture": "contenu/2026-12/2026-12-03-reel-formats/couverture2.jpg",
+      "plateformes": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "youtube"
+      ],
+      "grille": false
+    },
+    {
+      "id": "2026-12-19-reel-location",
+      "date": "2026-12-19 18:30",
+      "type": "reel",
+      "texte": "Nouveau chez LaCannette, la location longue durée.\nVotre machine à sceller et vos premières canettes à votre logo, dès 45 € par mois. De quoi vous équiper sans sortir tout le budget d'un coup.\nFaites votre simulation gratuite sur lacannette.fr/location-longue-duree, on vous répond sur WhatsApp au 06 26 94 09 51.\nRéservé aux professionnels, sous réserve d'acceptation du dossier.\n\n#location #coffeeshop #lacannette #canettepersonnalisee",
+      "statut": "en pause",
+      "medias": [
+        "contenu/2026-12/2026-12-19-reel-location/01.mp4"
+      ],
+      "couverture": "contenu/2026-12/2026-12-19-reel-location/couverture.jpg",
+      "plateformes": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "youtube"
+      ],
+      "grille": false
+    },
+    {
+      "id": "2026-12-19-reel-location-calcul",
+      "date": "2026-12-19 18:30",
+      "type": "reel",
+      "texte": "Et si votre machine à sceller vous coûtait moins cher qu'un café par jour ?\nAvec la location longue durée LaCannette, la machine et vos premières canettes à votre logo, c'est dès 45 € par mois. Pas besoin de sortir tout le budget d'un coup.\nFaites votre simulation gratuite sur lacannette.fr/location-longue-duree, on vous répond sur WhatsApp au 06 26 94 09 51.\nRéservé aux professionnels, sous réserve d'acceptation du dossier.\n\n#location #coffeeshop #lacannette #canettepersonnalisee",
+      "statut": "programmé",
+      "medias": [
+        "contenu/2026-12/2026-12-19-reel-location-calcul/01.mp4"
+      ],
+      "couverture": "contenu/2026-12/2026-12-19-reel-location-calcul/couverture.jpg",
+      "plateformes": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "youtube"
+      ],
+      "grille": false
+    },
+    {
+      "id": "2026-12-26-reel-location-simulateur",
+      "date": "2026-12-26 18:30",
+      "type": "reel",
+      "texte": "Votre mensualité en quatre questions.\nSur lacannette.fr/location-longue-duree, vous répondez à quatre questions simples et votre mensualité vous arrive directement sur WhatsApp. Machine à sceller et canettes à votre logo, dès 45 € par mois.\nUne question ? Écrivez-nous au 06 26 94 09 51.\nRéservé aux professionnels, sous réserve d'acceptation du dossier.\n\n#location #coffeeshop #lacannette #canettepersonnalisee",
+      "statut": "programmé",
+      "medias": [
+        "contenu/2026-12/2026-12-26-reel-location-simulateur/01.mp4"
+      ],
+      "couverture": "contenu/2026-12/2026-12-26-reel-location-simulateur/couverture.jpg",
+      "plateformes": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "youtube"
+      ],
+      "grille": false
+    }
+  ]
 }

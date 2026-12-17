@@ -1086,5 +1086,30 @@
         "le": "2026-12-17 00:00"
       }
     }
+  },
+  "2026-12-03-reel-formats": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/DhEENhEPWac/",
+        "le": "2026-12-17 21:45"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/1157897387227138",
+        "le": "2026-12-17 21:45"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-17 21:45"
+      },
+      "youtube": {
+        "statut": "publié",
+        "lien": "https://www.youtube.com/watch?v=Yvyizwi61UY",
+        "le": "2026-12-17 21:45"
+      }
+    }
   }
 }

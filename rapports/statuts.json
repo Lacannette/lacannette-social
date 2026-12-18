@@ -1111,5 +1111,30 @@
         "le": "2026-12-17 21:45"
       }
     }
+  },
+  "2026-12-18-reel-canette-vs-gobelet": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/DhFRlQBS0VL/",
+        "le": "2026-12-18 09:01"
+      }
+    }
+  },
+  "2026-12-18-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4054724712155972929 | https://www.instagram.com/stories/lacanettte/4054724790976032110 | https://www.instagram.com/stories/lacanettte/4054724875339251016",
+        "le": "2026-12-18 09:01"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-18 09:01"
+      }
+    }
   }
 }

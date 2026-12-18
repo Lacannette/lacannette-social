@@ -2,6 +2,7 @@
 
 | Date | Type | Lien | Début du texte |
 |---|---|---|---|
+| 2026-12-17 | VIDEO | [ouvrir](https://www.instagram.com/reel/DhEENhEPWac/) | Quel format pour vos boissons ? 250 ml, 330 ml courte ou sli |
 | 2026-12-17 | VIDEO | [ouvrir](https://www.instagram.com/reel/DhCcTU_Sqn9/) | Tu crois que c’est réservé aux grandes marques ? Voici les v |
 | 2026-12-16 | VIDEO | [ouvrir](https://www.instagram.com/reel/DhBu1BWoWq3/) | Une machine blanche, tout le monde l'a. Habillée à vos coule |
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8wejYDcmP/) | 3 couvercles, 3 usages. Le basique style soda, l'ouverture t |

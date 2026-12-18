@@ -71,6 +71,21 @@
         "youtube"
       ],
       "grille": false
+    },
+    {
+      "id": "2026-12-18-reel-canette-vs-gobelet",
+      "date": "2026-12-18 08:45",
+      "type": "reel",
+      "texte": "Gobelet ou canette ? 🥤🥫\nUne canette scellée, vous pouvez la retourner, pas une goutte ne sort. Un gobelet… vous connaissez la suite.\nCoffee shops, bars, hôtels, glaciers, on vous fait un devis sur mesure, gratuit et rapide. Écrivez-nous sur WhatsApp au 06 26 94 09 51.\n\nVidéo générée par IA, le café MILA est fictif.\n\n#canette #coffeeshop #matcha #lacannette",
+      "statut": "programmé",
+      "medias": [
+        "contenu/2026-12/2026-12-18-reel-canette-vs-gobelet/01.mp4"
+      ],
+      "couverture": "contenu/2026-12/2026-12-18-reel-canette-vs-gobelet/couverture.jpg",
+      "plateformes": [
+        "instagram"
+      ],
+      "grille": false
     }
   ]
 }

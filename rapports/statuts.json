@@ -1206,5 +1206,30 @@
         "le": "2026-12-19 12:50"
       }
     }
+  },
+  "2026-12-19-reel-location-calcul": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/DhI36lzIFc8/",
+        "le": "2026-12-19 18:33"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/1202611122717579",
+        "le": "2026-12-19 18:33"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-19 18:34"
+      },
+      "youtube": {
+        "statut": "publié",
+        "lien": "https://www.youtube.com/watch?v=G4Ut1zzJpus",
+        "le": "2026-12-19 18:34"
+      }
+    }
   }
 }

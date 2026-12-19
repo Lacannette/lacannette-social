@@ -1161,5 +1161,50 @@
         "le": "2026-12-18 17:53"
       }
     }
+  },
+  "2026-12-19-story-location-s1": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4055564160561151665",
+        "le": "2026-12-19 12:49"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-19 12:49"
+      }
+    }
+  },
+  "2026-12-11-evenementiel": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4055564357777345918",
+        "le": "2026-12-19 12:49"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-19 12:49"
+      }
+    }
+  },
+  "2026-12-19-stories": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4055564549415081829 | https://www.instagram.com/stories/lacanettte/4055564704637880801 | https://www.instagram.com/stories/lacanettte/4055564861462908231",
+        "le": "2026-12-19 12:50"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-19 12:50"
+      }
+    }
   }
 }

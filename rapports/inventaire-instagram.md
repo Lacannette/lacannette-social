@@ -10,7 +10,7 @@
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8uuhcDl2g/) | LaCannette. Machines et canettes à votre logo, en vente ou e |
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8utb-iVXV/) | LaCannette. Machines et canettes à votre logo, en vente ou e |
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8usBOpdZB/) | LaCannette. Machines et canettes à votre logo, en vente ou e |
-| 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8upIcII5q/) | La location longue durée, dès 45 € par mois. Équipez-vous de |
+| 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8upIcII5q/) | La location longue durée, dès 45 HT € par mois. Équipez-vous |
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8umYpIDjI/) | Canette vs gobelet. Même boisson, deux contenants. La canett |
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8ujhpILC_/) | 5 formats, de 250 à 500 ml. 250 ml, 330 ml courte ou slim, 5 |
 | 2026-12-15 | IMAGE | [ouvrir](https://www.instagram.com/p/Dg8uiHOIOsh/) | LaCannette Pro. Fiable, simple, efficace. Vous posez la cane |

@@ -1276,5 +1276,35 @@
         "le": "2026-12-21 08:08"
       }
     }
+  },
+  "2026-12-21-story-location-s2": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4057005305204558103",
+        "le": "2026-12-21 12:32"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-21 12:32"
+      }
+    }
+  },
+  "2026-12-13-livraison-europe": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4057005435151950022",
+        "le": "2026-12-21 12:32"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-21 12:32"
+      }
+    }
   }
 }

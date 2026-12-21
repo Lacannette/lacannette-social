@@ -2,6 +2,7 @@
 
 | Date | Type | Lien | Début du texte |
 |---|---|---|---|
+| 2026-12-21 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DhM6AiJDkoq/) | Combien coûterait votre machine au mois ? Notre simulateur v |
 | 2026-12-19 | VIDEO | [ouvrir](https://www.instagram.com/reel/DhI36lzIFc8/) | Et si votre machine à sceller vous coûtait moins cher qu'un  |
 | 2026-12-18 | VIDEO | [ouvrir](https://www.instagram.com/reel/DhFRlQBS0VL/) | Gobelet ou canette ? Une canette scellée, vous pouvez la ret |
 | 2026-12-17 | VIDEO | [ouvrir](https://www.instagram.com/reel/DhEENhEPWac/) | Quel format pour vos boissons ? 250 ml, 330 ml courte ou sli |

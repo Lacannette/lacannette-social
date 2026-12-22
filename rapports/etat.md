@@ -1,10 +1,10 @@
-# État du robot — 21/12/2026 15:46
+# État du robot — 22/12/2026 14:46
 
 - Connexion Facebook : Vérifié (LaCannette)
-- Instagram : Vérifié (@lacanettte — 225 abonnés, 13 publications)
-- Quota Instagram (24 h) : 3 / 100
-- Accès aux données Meta : jusqu'au 30/01/2027 (dans 40 jours, source : Meta)
-- TikTok : Vérifié (Lacannette) — autorisation jusqu'au 16/11/2027 (dans 330 jours)
+- Instagram : Vérifié (@lacanettte — 223 abonnés, 13 publications)
+- Quota Instagram (24 h) : 5 / 100
+- Accès aux données Meta : jusqu'au 30/01/2027 (dans 39 jours, source : Meta)
+- TikTok : Vérifié (Lacannette) — autorisation jusqu'au 16/11/2027 (dans 329 jours)
 - TikTok (Zernio, publication automatique) : Vérifié (@lacanettte)
 - YouTube (Zernio, publication automatique) : Vérifié (@lacannette-o3y)
-- Calendrier : 69 publication(s) programmée(s), Vérifié
+- Calendrier : 66 publication(s) programmée(s), Vérifié

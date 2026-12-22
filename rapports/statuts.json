@@ -1321,5 +1321,45 @@
         "le": "2026-12-22 11:01"
       }
     }
+  },
+  "2026-12-22-story-location-s1": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4057729871338398748",
+        "le": "2026-12-22 12:32"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-22 12:32"
+      }
+    }
+  },
+  "2026-12-22-reel-logo": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/DhP8_hMwj6N/",
+        "le": "2026-12-22 12:32"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/2219977798911170",
+        "le": "2026-12-22 12:33"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-22 12:33"
+      },
+      "youtube": {
+        "statut": "publié",
+        "lien": "https://www.youtube.com/watch?v=F5ai9bv0skc",
+        "le": "2026-12-22 12:33"
+      }
+    }
   }
 }

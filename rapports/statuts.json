@@ -1391,5 +1391,20 @@
         "le": "2026-12-24 08:30"
       }
     }
+  },
+  "2026-12-24-dernier-jour-kit": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4059163408376336987",
+        "le": "2026-12-24 12:00"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-24 12:00"
+      }
+    }
   }
 }

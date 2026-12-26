@@ -1436,5 +1436,30 @@
         "le": "2026-12-26 12:30"
       }
     }
+  },
+  "2026-12-26-reel-location-simulateur": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/reel/Dha5IdOP5pW/",
+        "le": "2026-12-26 18:30"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "https://www.facebook.com/reel/1175528388557906",
+        "le": "2026-12-26 18:31"
+      },
+      "tiktok": {
+        "statut": "publié",
+        "lien": "publié via Zernio",
+        "le": "2026-12-26 18:31"
+      },
+      "youtube": {
+        "statut": "publié",
+        "lien": "https://www.youtube.com/watch?v=0wqav05NIjE",
+        "le": "2026-12-26 18:31"
+      }
+    }
   }
 }

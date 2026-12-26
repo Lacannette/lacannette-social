@@ -1421,5 +1421,20 @@
         "le": "2026-12-26 11:01"
       }
     }
+  },
+  "2026-12-26-story-location-s1": {
+    "statut": "publié",
+    "resultats": {
+      "instagram": {
+        "statut": "publié",
+        "lien": "https://www.instagram.com/stories/lacanettte/4060628053268701351",
+        "le": "2026-12-26 12:30"
+      },
+      "facebook": {
+        "statut": "publié",
+        "lien": "story publiée",
+        "le": "2026-12-26 12:30"
+      }
+    }
   }
 }

@@ -2,6 +2,7 @@
 
 | Date | Type | Lien | Début du texte |
 |---|---|---|---|
+| 2026-12-26 | VIDEO | [ouvrir](https://www.instagram.com/reel/Dha5IdOP5pW/) | Votre mensualité en quatre questions. Sur lacannette.fr/loca |
 | 2026-12-22 | VIDEO | [ouvrir](https://www.instagram.com/reel/DhP8_hMwj6N/) | Du logo à la canette, en 4 étapes. Vous envoyez votre logo,  |
 | 2026-12-21 | CAROUSEL_ALBUM | [ouvrir](https://www.instagram.com/p/DhM6AiJDkoq/) | Combien coûterait votre machine au mois ? Notre simulateur v |
 | 2026-12-19 | VIDEO | [ouvrir](https://www.instagram.com/reel/DhI36lzIFc8/) | Et si votre machine à sceller vous coûtait moins cher qu'un  |
